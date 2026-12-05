@@ -74,7 +74,7 @@ Every part is built to native Tarkov standards from base-game EFT assets and ori
 ## Installation
 1. Ensure both **Escape from Tarkov** and **SPT.Server.exe** are closed.
 2. Extract `MigueR33-9x39Pack-1.0.0.7z` directly into your **SPT / Escape from Tarkov root directory** (so the mod sits at `<GameRoot>/SPT_Runtime/user/mods/9x39Pack/`, or copy `9x39Pack/` into `<SPT_Runtime>/user/mods/` if your server folder has a custom name).
-3. Launch `SPT.Server.exe` and verify `9x39 Pack version 1.0.0` (`com.miguer33.pack9x39`) loads cleanly (`[9x39 Pack] Loaded 14/14 custom items.`).
+3. Launch `SPT.Server.exe` and verify `9x39 Pack version 1.0.0` (`com.miguer33.9x39pack`) loads cleanly (`[9x39 Pack] Loaded 14/14 custom items.`).
 
 ## Uninstallation
 1. Sell or remove any AK-9, AK-9-01, or OTs-12 weapons and parts from your player stash and equipment slots.

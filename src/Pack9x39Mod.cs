@@ -14,7 +14,7 @@ namespace Pack9x39
 {
     public record ModMetadata : IModMetadata
     {
-        public string ModGuid { get; init; } = "com.miguer33.pack9x39";
+        public string ModGuid { get; init; } = "com.miguer33.9x39pack";
         public string Name { get; init; } = "9x39 Pack";
         public string Author { get; init; } = "MigueR33";
         public List<string>? Contributors { get; init; } = new List<string>();
