@@ -1,0 +1,88 @@
+# 9x39 Pack (AK-9, AK-9-01 & OTs-12 "Tiss") for SPT 4.1
+
+**Author:** MigueR33  
+**Version:** 1.0.0  
+**SPT Version:** `~4.1.0`  
+**Dependency:** [WTT-ServerCommonLib](https://forge.sp-tarkov.com/) `~3.0.0`
+
+Adds three iconic Russian subsonic `9x39mm` compact assault rifles to Escape from Tarkov — the **Kalashnikov AK-9 (2009)**, the early **Izhmash AK-9-01 (2004 prototype)**, and the **TsKIB SOO OTs-12 "Tiss" (1993)** — complete with their dedicated custom-modeled suppressors, muzzle devices, dust cover/rear sight, barrel extension, compact AK-9 receiver/furniture, and AK-fitted `9x39` magazines.
+
+Every part is built to native Tarkov standards from base-game EFT assets and original hollow-bore Blender geometry with Tarkov-matched metal/polymer textures — **zero third-party mod assets**, real-world specifications, multi-language localization (`EN`, `ES`, `ES-MX`, `RU`), shared vanilla **AKSU / AK74 weapon mastery**, balanced **Prapor LL2–LL3** progression, and rare weapon-box loot spawns.
+
+---
+
+## Included Weapons & Parts (14 Custom Items)
+
+### Weapons
+1. **Kalashnikov AK-9 9x39 Assault Rifle** *(Izhmash, 2009 — Primary slot, `5x2` suppressed / `4x2` folded)*
+   - Custom compact AK-100 series receiver with recessed barrel and integrated PP-19-01 style front sight block, short AK-9 gas tube, and railed polymer handguard with front sight cutout.
+   - Real-world specs: **700 RPM** (`semi / full-auto`), **3.79 kg** with QD suppressor (`3.09 kg` unsuppressed), **400 m** effective range.
+   - Ships factory-equipped with the **AK-9 9x39 quick-detach sound suppressor** and the smooth black polymer **AK-9 20-round magazine**.
+
+2. **Izhmash AK-9-01 9x39 Compact Assault Rifle** *(2004 Prototype — Primary slot)*
+   - Based on the early 2004 Izhmash prototype (stamped `АК-9-01`), built on an AKS-74UN platform with side dovetail rail, original AKS-74U dust cover & iron sights, and PP-19-01 pistol grip.
+   - Real-world specs: **800 RPM** (`semi / full-auto`), **400 m** effective range.
+   - Ships factory-equipped with its **long barrel extension** (`M14x1` threaded), **five-port oval slotted flash hider** (swappable with the dedicated **AK-9-01 sound suppressor**), and **OTs-12 20-round ribbed steel magazine**.
+
+3. **OTs-12 "Tiss" 9x39 Compact Assault Rifle** *(TsKIB SOO, 1993 — Primary slot)*
+   - Early 1990s MVD compact assault rifle rechambering the AKS-74U for subsonic `9x39mm`.
+   - Real-world specs: **800 RPM** (`semi / full-auto`), **2.53 kg** unloaded without magazine, **400 m** effective range.
+   - Ships factory-equipped with the **OTs-12 dust cover** (hinged top sight removed, protected diopter rear sight mounted at the rear of the receiver), **OTs-12 two-window muzzle brake**, and **OTs-12 20-round ribbed steel magazine**. Also accepts the multi-caliber **SilencerCo Hybrid 46** direct-thread adapter.
+
+### Accessories & Magazines
+- **AK-9 9x39 Quick-Detach Sound Suppressor** — All-steel QD suppressor (`0.70 kg`, `-15` ergonomics, `-30` loudness, hollow bore & front notches). Fits exclusively on the AK-9.
+- **AK-9-01 9x39 Sound Suppressor** — Detachable steel suppressor with wrapped midsection and knurled collar (`0.55 kg`, `-15` ergonomics, `-30` loudness). Threads onto the AK-9-01 long barrel extension.
+- **AK-9-01 9x39 Long Barrel Extension** — Hollow steel barrel extension (`0.25 kg`, `-4%` recoil, `+4%` muzzle velocity, `+3%` accuracy, `-4` ergonomics) threaded `M14x1` for the AK-9-01 flash hider or suppressor.
+- **AK-9-01 9x39 Slotted Flash Hider** — Five-port oval slotted flash hider (`0.045 kg`, `-2%` recoil, `-1` ergonomics).
+- **OTs-12 9x39 Muzzle Brake** — Factory two-window muzzle brake (`0.14 kg`, `-8%` recoil, `-3` ergonomics).
+- **OTs-12 Dust Cover with Rear Sight** — Smooth AKS-74U-derived dust cover with rear protected diopter sight (`0.15 kg`, `+5` ergonomics), zeroed cleanly to the front post.
+- **AK-9 Gas Tube & Polymer Handguard with Rail** — Dedicated compact AK-9 short gas tube and notched lower-rail polymer handguard.
+- **AK-9 9x39 20-round Magazine** — Smooth matte-black polymer 20-round magazine fitted for AK receivers.
+- **OTs-12 9x39 20-round Magazine** — Ribbed steel 20-round magazine (`0.25 kg`), faithful to the OTs-12 "Tiss" / OTs-14 "Groza".
+- **9x39 SR3M.130 30-round Magazine (Black)** — Black-finished steel 30-round magazine fitted for AK receivers.
+- *All three magazines are 100% cross-compatible across the OTs-12, AK-9-01, and AK-9.*
+
+---
+
+## Trader Progression, Mastery & Loot
+
+### Prapor
+| Loyalty Level | Item | Price / Barter |
+|---|---|---|
+| **LL2** | **OTs-12 "Tiss" 9x39** *(assembled w/ cover, brake & 20-rd steel mag)* | `52,000 ₽` |
+| **LL2** | **Izhmash AK-9-01 9x39** *(assembled w/ barrel ext., flash hider & 20-rd mag)* | **Barter:** `2x Weapon parts` + `1x Gunpowder "Eagle"` |
+| **LL2** | OTs-12 20-rd steel magazine | `6,200 ₽` |
+| **LL2** | OTs-12 muzzle brake / OTs-12 dust cover with rear sight | `3,200 ₽` / `4,000 ₽` |
+| **LL2** | AK-9-01 long barrel extension / slotted flash hider | `8,500 ₽` / `2,400 ₽` |
+| **LL3** | **Kalashnikov AK-9 9x39** *(assembled w/ QD suppressor & 20-rd polymer mag)* | `105,000 ₽` |
+| **LL3** | AK-9 QD sound suppressor / AK-9-01 sound suppressor | `28,000 ₽` / `26,000 ₽` |
+| **LL3** | AK-9 20-rd polymer magazine / SR3M.130 30-rd magazine (Black) | `7,500 ₽` / `28,000 ₽` |
+| **LL3** | AK-9 gas tube / AK-9 polymer handguard with rail | `3,500 ₽` / `7,000 ₽` |
+
+### Weapon Mastery & Static Loot
+- **Shared Vanilla Masteries:**
+  - **OTs-12 "Tiss"** and **AK-9-01** share the base-game **AKSU** mastery (`Level 2: 275`, `Level 3: 350`).
+  - **Kalashnikov AK-9** shares the base-game **AK74** mastery (`Level 2: 2000`, `Level 3: 2200`).
+- **Rare World Spawns:** Low spawn weight in weapon boxes (`4x4`, `5x5`, `5x2`, `6x3`), weapon airdrops, and buried barrel caches (OTs-12) reflecting their real-world rarity.
+
+---
+
+## Requirements
+- **SPT 4.1.x**
+- **WTT-ServerCommonLib 3.0.x** installed first.
+
+## Installation
+1. Ensure both **Escape from Tarkov** and **SPT.Server.exe** are closed.
+2. Extract `MigueR33-9x39Pack-1.0.0.7z` directly into your **SPT / Escape from Tarkov root directory** (so the mod sits at `<GameRoot>/SPT_Runtime/user/mods/9x39Pack/`, or copy `9x39Pack/` into `<SPT_Runtime>/user/mods/` if your server folder has a custom name).
+3. Launch `SPT.Server.exe` and verify `9x39 Pack version 1.0.0` (`com.miguer33.pack9x39`) loads cleanly (`[9x39 Pack] Loaded 14/14 custom items.`).
+
+## Uninstallation
+1. Sell or remove any AK-9, AK-9-01, or OTs-12 weapons and parts from your player stash and equipment slots.
+2. Delete `<SPT_Runtime>/user/mods/9x39Pack/`.
+
+---
+
+## Credits & Disclaimer
+- Created by **MigueR33**.
+- Built for SPT 4.1 using **WTT-ServerCommonLib** by GrooveypenguinX / The WTT Team.
+- Base weapon assets are derived exclusively from Escape from Tarkov (© Battlestate Games Limited) and combined with original custom geometry, textures, and code by MigueR33 for free non-commercial use in SPT. No third-party mod assets are included.

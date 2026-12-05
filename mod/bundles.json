@@ -1,0 +1,117 @@
+{
+  "manifest": [
+    {
+      "key": "variantes9x39/mag_sr3m130_negro_9x39_30.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/variantes9x39_textures.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/mag_ots12_tskib_9x39_20.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/muzzle_ots12_tskib_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/reciever_ots12_tskib_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/mag_ak9_izhmash_9x39_20.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/muzzle_ots12_largo_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/muzzle_ots12_apagallamas_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/silencer_ak9_izhmash_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/silencer_ots12_malysh_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/variantes9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/weapon_ak9_izhmash_9x39_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/gas_block_ak9_izhmash_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/handguard_ak9_izhmash_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Build & compiled outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.rsp
+
+# Large binary assets & release archives (distributed via GitHub Releases)
+*.bundle
+*.7z
+*.zip
+*.rar
+*.blend
+*.blend1
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

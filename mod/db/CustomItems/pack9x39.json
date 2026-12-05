@@ -1,0 +1,2201 @@
+{
+  "6c28b080c2995ea61a125c1a": {
+    "itemTplToClone": "57dc2fa62459775949412633",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "overrideProperties": {
+      "ammoCaliber": "Caliber9x39",
+      "defAmmo": "57a0dfb82459774d3078b56c",
+      "defMagType": "6c88482f1ce66338d26790c7",
+      "Chambers": [
+        {
+          "_id": "6c00c949c9c0a8b635496eb0",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ],
+                "MaxStackCount": 0
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6c0f5da6e29fff902eb035b6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5f6341043ada5942720e2dc5",
+                  "6087e663132d4d12c81fd96b",
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5e2192a498a36665e8337386",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "5998517986f7746017232f7e",
+                  "623c3be0484b5003161840dc",
+                  "628c9ab845c59e5b80768a81",
+                  "628a664bccaab13006640e47",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6c9e3938432ca678d429985b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "59ecc28286f7746d7a68aa8c",
+                  "5ab626e4d8ce87272e4c6e43",
+                  "57dc347d245977596754e7a1",
+                  "66ac9d9740e27931602042d4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cc47065f7f2def343854746",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c532f8c5aaf6a6964dab802",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6c88482f1ce66338d26790c7",
+                  "6c6c5064a224385abf4a1f20",
+                  "6cc7550b295c3d009e7d4223"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "6cb7666bc6e90409ef1a0f28",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ce69a15396a39603a9ecf1d",
+                  "59bffc1f86f77435b128b872"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cb94957cda4a28c4b26aefb",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6c769b955c4a9f6f6eb8e91a",
+                  "57dc334d245977597164366f",
+                  "5839a7742459773cf9693481",
+                  "655cb6b5d680a544f30607fa"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cce47915ed5d3c8854e2602",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "6c28b080c2995ea61a125c1a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "59d36a0086f7747e673f3946"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "bFirerate": 800,
+      "RecoilForceUp": 108,
+      "RecoilForceBack": 330,
+      "Velocity": 0,
+      "bEffDist": 400
+    },
+    "locales": {
+      "en": {
+        "name": "OTs-12 \"Tiss\" 9x39 compact assault rifle",
+        "shortName": "OTs-12",
+        "description": "Compact assault rifle developed by TsKIB SOO in the early 1990s for MVD units: an AKS-74U rechambered for the subsonic 9x39 cartridge, fed from 20-round magazines. Only a few hundred were made."
+      },
+      "es": {
+        "name": "Fusil de asalto compacto OTs-12 «Tiss» 9x39",
+        "shortName": "OTs-12",
+        "description": "Fusil de asalto compacto desarrollado por el TsKIB SOO a principios de los noventa para unidades del MVD: un AKS-74U recalibrado al cartucho subsónico 9x39, con cargadores de 20. Solo se fabricaron unos centenares."
+      },
+      "es-mx": {
+        "name": "Fusil de asalto compacto OTs-12 «Tiss» 9x39",
+        "shortName": "OTs-12",
+        "description": "Un AKS-74U recalibrado al cartucho subsónico 9x39 por el TsKIB SOO."
+      },
+      "ru": {
+        "name": "Малогабаритный автомат ОЦ-12 «Тисс» 9x39",
+        "shortName": "ОЦ-12",
+        "description": "Малогабаритный автомат, разработанный в ЦКИБ СОО в начале 1990-х годов для подразделений МВД на базе АКС-74У под дозвуковой патрон 9x39. Выпущен небольшой партией."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 48000,
+    "handbookPriceRoubles": 38400,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
+        "probability": 8
+      }
+    ],
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "AKSU",
+        "Level2": 275,
+        "Level3": 350,
+        "Templates": [
+          "6c28b080c2995ea61a125c1a"
+        ]
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6ccddc40b8c3dedc3e9da264",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "OTs-12",
+        "_parent": "6cae9065b33d0c726e3d4046",
+        "_encyclopedia": "6c28b080c2995ea61a125c1a",
+        "_items": [
+          {
+            "_id": "6cae9065b33d0c726e3d4046",
+            "_tpl": "6c28b080c2995ea61a125c1a",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6c78d7175e6f0ccb19186a0e",
+            "_tpl": "57e3dba62459770f0c32322b",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6ca12e6c8e08cae39ee87b75",
+            "_tpl": "57dc347d245977596754e7a1",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6c9b17b4f54894a2a058eb50",
+            "_tpl": "6c88482f1ce66338d26790c7",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6c12df399570ccfe0500731c",
+            "_tpl": "6ce69a15396a39603a9ecf1d",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6c28f724f651c25ff4b44175",
+            "_tpl": "6c769b955c4a9f6f6eb8e91a",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6cc6d3aea5af490b99a13fa5",
+            "_tpl": "59d36a0086f7747e673f3946",
+            "parentId": "6cae9065b33d0c726e3d4046",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "6c2d40bdc22b53c75a480d63",
+            "_tpl": "57dc32dc245977596d4ef3d3",
+            "parentId": "6cc6d3aea5af490b99a13fa5",
+            "slotId": "mod_handguard"
+          }
+        ]
+      }
+    ]
+  },
+  "6cb0bc3dd6673e06aafa6dd3": {
+    "itemTplToClone": "583990e32459771419544dd2",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "overrideProperties": {
+      "ammoCaliber": "Caliber9x39",
+      "defAmmo": "57a0dfb82459774d3078b56c",
+      "defMagType": "6c88482f1ce66338d26790c7",
+      "Chambers": [
+        {
+          "_id": "6c2a82ea53dba9f3d439fba9",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ],
+                "MaxStackCount": 0
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6ce95bfb9e3cd68db4eb81f0",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5998517986f7746017232f7e",
+                  "5f6341043ada5942720e2dc5",
+                  "6087e663132d4d12c81fd96b",
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5e2192a498a36665e8337386",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "623c3be0484b5003161840dc",
+                  "628c9ab845c59e5b80768a81",
+                  "628a664bccaab13006640e47",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6cff4514d12d5c240f58dbf5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "59ecc28286f7746d7a68aa8c",
+                  "5ab626e4d8ce87272e4c6e43",
+                  "57dc347d245977596754e7a1",
+                  "66ac9d9740e27931602042d4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c3649cb7887a6bb0e0d4e78",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cd6143fbc974f45e02e91f0",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6c88482f1ce66338d26790c7",
+                  "6c6c5064a224385abf4a1f20",
+                  "6cc7550b295c3d009e7d4223"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "6cd65feaff343bdfde89a29d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ce5cfedc343cef026feae5f",
+                  "59bffc1f86f77435b128b872"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c8f9bb44cc97e4f21625382",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57dc334d245977597164366f",
+                  "5839a7742459773cf9693481",
+                  "655cb6b5d680a544f30607fa"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c67c50150d2e0b51a4fa8e3",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5947db3f86f77447880cf76f",
+                  "6113d6c3290d254f5e6b27db",
+                  "57486e672459770abd687134",
+                  "618a5d5852ecee1505530b2a",
+                  "5c82342f2e221644f31c060e",
+                  "576fd4ec2459777f0b518431",
+                  "5c82343a2e221644f31c0611",
+                  "5cf638cbd7f00c06595bc936",
+                  "5a7c74b3e899ef0014332c29",
+                  "591ee00d86f774592f7b841e",
+                  "5d0a29ead7ad1a0026013f27",
+                  "618a75c9a3884f56c957ca1b",
+                  "57acb6222459771ec34b5cb0",
+                  "5c61a40d2e2216001403158d",
+                  "5c90c3622e221601da359851",
+                  "638db77630c4240f9e06f8b6",
+                  "63d114019e35b334d82302f7",
+                  "6544d4187c5457729210d277",
+                  "65f1b1176dbd6c5ba2082eed"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c49092d253aabdc5dc3b009",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "6cb0bc3dd6673e06aafa6dd3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "59d36a0086f7747e673f3946"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "bFirerate": 800,
+      "RecoilForceUp": 108,
+      "RecoilForceBack": 330,
+      "Velocity": 0,
+      "bEffDist": 400
+    },
+    "locales": {
+      "en": {
+        "name": "Izhmash AK-9-01 9x39 compact assault rifle",
+        "shortName": "AK-9-01",
+        "description": "Early 2004 Izhmash prototype of the AK-9 (stamped \"АК-9-01\" on the receiver), built on an AKS-74UN rechambered for 9x39 with an extended barrel, slotted flash hider, side rail for optics, PP-19-01 pistol grip and dedicated detachable sound suppressor."
+      },
+      "es": {
+        "name": "Fusil de asalto compacto Izhmash AK-9-01 9x39",
+        "shortName": "AK-9-01",
+        "description": "Primer prototipo del AK-9 desarrollado por Izhmash en 2004 (estampado «АК-9-01» en el cajón), construido sobre un AKS-74UN recalibrado a 9x39 con cañón prolongado, apagallamas ranurado, carril lateral para ópticas, empuñadura del PP-19-01 y silenciador desmontable propio."
+      },
+      "es-mx": {
+        "name": "Fusil de asalto compacto Izhmash AK-9-01 9x39",
+        "shortName": "AK-9-01",
+        "description": "Prototipo de 2004 del AK-9 sobre AKS-74UN en 9x39 con cañón prolongado."
+      },
+      "ru": {
+        "name": "Малогабаритный автомат Ижмаш АК-9-01 9x39",
+        "shortName": "АК-9-01",
+        "description": "Ранний опытный образец АК-9 разработки «Ижмаша» 2004 года (маркировка «АК-9-01» на ствольной коробке), выполненный на базе АКС-74УН под патрон 9x39 с удлинённым стволом, щелевым пламегасителем, боковой планкой, рукояткой от ПП-19-01 и съёмным глушителем."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 56000,
+    "handbookPriceRoubles": 44800,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 10
+      }
+    ],
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "AKSU",
+        "Level2": 275,
+        "Level3": 350,
+        "Templates": [
+          "6cb0bc3dd6673e06aafa6dd3"
+        ]
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6c4f78ee82d4fda6f3bde28c",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "AK-9-01",
+        "_parent": "6c665f27fda52b9a904b27bf",
+        "_encyclopedia": "6cb0bc3dd6673e06aafa6dd3",
+        "_items": [
+          {
+            "_id": "6c665f27fda52b9a904b27bf",
+            "_tpl": "6cb0bc3dd6673e06aafa6dd3",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6c96d26c0749cbe8e0b11897",
+            "_tpl": "5998517986f7746017232f7e",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6c1b92c6b5ada6a12e89925e",
+            "_tpl": "57dc347d245977596754e7a1",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6c6dc54bc2b121a7ed6857b9",
+            "_tpl": "6c88482f1ce66338d26790c7",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6c7866de22adec11e6165dd1",
+            "_tpl": "6ce5cfedc343cef026feae5f",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6c0d1f1bcc6fbeeaa21cbcb2",
+            "_tpl": "57dc334d245977597164366f",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6c1bb5124a22b0e82f05e6e2",
+            "_tpl": "59d36a0086f7747e673f3946",
+            "parentId": "6c665f27fda52b9a904b27bf",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "6cc97bf2ae7e1ecced66d39a",
+            "_tpl": "57dc32dc245977596d4ef3d3",
+            "parentId": "6c1bb5124a22b0e82f05e6e2",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "6cb36624efb4146f3dac2a0a",
+            "_tpl": "6cf700153b59b600f1a22a9b",
+            "parentId": "6c7866de22adec11e6165dd1",
+            "slotId": "mod_muzzle"
+          }
+        ]
+      }
+    ]
+  },
+  "6ce5cfedc343cef026feae5f": {
+    "itemTplToClone": "5c0000c00db834001a6697fc",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/muzzle_ots12_largo_9x39.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "6cf0c82b60000e62dd0ad31b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "6ce5cfedc343cef026feae5f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6cf700153b59b600f1a22a9b",
+                  "6c528325173868020df5f224"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Recoil": -4,
+      "Velocity": 4,
+      "Accuracy": 3,
+      "Ergonomics": -4,
+      "Weight": 0.25
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9-01 9x39 long barrel extension",
+        "shortName": "AK-9-01 LB",
+        "description": "Barrel extension of the 2004 Izhmash AK-9-01 prototype. Threaded M14x1 for its flash hider or suppressor."
+      },
+      "es": {
+        "name": "Prolongación de cañón del AK-9-01 9x39",
+        "shortName": "Cañón AK-9-01",
+        "description": "Prolongación de cañón del prototipo Izhmash AK-9-01 (2004). Roscada M14x1 para su apagallamas o silenciador."
+      },
+      "es-mx": {
+        "name": "Prolongación de cañón del AK-9-01 9x39",
+        "shortName": "Cañón AK-9-01",
+        "description": "Prolongación de cañón del prototipo AK-9-01 (2004)."
+      },
+      "ru": {
+        "name": "Удлинитель ствола АК-9-01 9x39",
+        "shortName": "Удл. АК-9-01",
+        "description": "Удлинитель ствола опытного автомата АК-9-01 (2004). Имеет резьбу M14x1 под пламегаситель или глушитель."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 9775,
+    "handbookPriceRoubles": 7650,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c782f9caed12aed8dd6bcce": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 8500,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6cf700153b59b600f1a22a9b": {
+    "itemTplToClone": "57dc324a24597759501edc20",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/muzzle_ots12_apagallamas_9x39.bundle",
+        "rcid": ""
+      },
+      "Recoil": -2,
+      "Ergonomics": -1,
+      "Weight": 0.045
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9-01 9x39 slotted flash hider",
+        "shortName": "AK-9-01 FH",
+        "description": "Five-port oval slotted flash hider of the 2004 Izhmash AK-9-01 prototype. Fits the AK-9-01 barrel extension."
+      },
+      "es": {
+        "name": "Apagallamas ranurado del AK-9-01 9x39",
+        "shortName": "Apag. AK-9-01",
+        "description": "Apagallamas de cinco puertos ovalados del prototipo Izhmash AK-9-01 (2004). Va en su prolongación de cañón."
+      },
+      "es-mx": {
+        "name": "Apagallamas ranurado del AK-9-01 9x39",
+        "shortName": "Apag. AK-9-01",
+        "description": "Apagallamas ranurado del prototipo AK-9-01 (2004)."
+      },
+      "ru": {
+        "name": "Щелевой пламегаситель АК-9-01 9x39",
+        "shortName": "ПГ АК-9-01",
+        "description": "Щелевой пламегаситель опытного АК-9-01 (2004). Устанавливается на удлинитель ствола."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 2760,
+    "handbookPriceRoubles": 2160,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6ceda698b90642165d36f2ad": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 2400,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6cd0a3b408379919001a7358": {
+    "itemTplToClone": "5ac66d725acfc43b321d4b60",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "overrideProperties": {
+      "ammoCaliber": "Caliber9x39",
+      "defAmmo": "57a0dfb82459774d3078b56c",
+      "defMagType": "6c6c5064a224385abf4a1f20",
+      "Chambers": [
+        {
+          "_id": "6c1612e0efcdbd24342bdd08",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6cddd73a96571e50f8b4ae8a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ca682f10e1cd7541eea6087"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6c75f520a62398e8a41418bb",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_launcher",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c19ac2650ac16d13c9dc0ee",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6c491c38908c41ce1243944e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cf00e225301b17d499f8691",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5f6341043ada5942720e2dc5",
+                  "6087e663132d4d12c81fd96b",
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5e2192a498a36665e8337386",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "5998517986f7746017232f7e",
+                  "623c3be0484b5003161840dc",
+                  "628a664bccaab13006640e47",
+                  "628c9ab845c59e5b80768a81",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6cd6fc0c0d4e97ff7d6f6afc",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5649af094bdc2df8348b4586",
+                  "5ac50da15acfc4001718d287",
+                  "5d2c76ed48f03532f2136169",
+                  "5d2c770c48f0354b4a07c100",
+                  "5d2c772c48f0355d95672c25",
+                  "5649af884bdc2d1b2b8b4589",
+                  "628a665a86cbd9750d2ff5e5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6ca66d601652e9181ea8fbd6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ac733a45acfc400192630e2",
+                  "5649b0544bdc2d1b2b8b458a",
+                  "5ac72e475acfc400180ae6fe",
+                  "5649d9a14bdc2d79388b4580",
+                  "628a7b23b0f75035732dd565",
+                  "649ec2cec93611967b03495e",
+                  "5bf3f59f0db834001a6fa060"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c9f33bc438cedb8a2128554",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ac50c185acfc400163398d4",
+                  "5cf50fc5d7f00c056c53f83c",
+                  "5ac78eaf5acfc4001926317a",
+                  "5beec8b20db834001961942a",
+                  "6386300124a1dc425c00577a",
+                  "649ec87d8007560a9001ab36",
+                  "6761779c48fa5c377e06fc3f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6c43f44b3fe6cf56277abcf5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6c6c5064a224385abf4a1f20",
+                  "6cc7550b295c3d009e7d4223",
+                  "6c88482f1ce66338d26790c7"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "6c8cab5bc7393382e08bc72b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5947db3f86f77447880cf76f",
+                  "6113d6c3290d254f5e6b27db",
+                  "57486e672459770abd687134",
+                  "618a5d5852ecee1505530b2a",
+                  "5c82342f2e221644f31c060e",
+                  "576fd4ec2459777f0b518431",
+                  "5c82343a2e221644f31c0611",
+                  "5cf638cbd7f00c06595bc936",
+                  "5a7c74b3e899ef0014332c29",
+                  "591ee00d86f774592f7b841e",
+                  "5d0a29ead7ad1a0026013f27",
+                  "618a75c9a3884f56c957ca1b",
+                  "57acb6222459771ec34b5cb0",
+                  "5c61a40d2e2216001403158d",
+                  "5c90c3622e221601da359851",
+                  "638db77630c4240f9e06f8b6",
+                  "63d114019e35b334d82302f7",
+                  "6544d4187c5457729210d277",
+                  "65f1b1176dbd6c5ba2082eed"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cdb51fd092c0126812ace37",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "6cd0a3b408379919001a7358",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "bFirerate": 700,
+      "RecoilForceUp": 112,
+      "RecoilForceBack": 340,
+      "Velocity": 0,
+      "bEffDist": 400,
+      "CenterOfImpact": 0.1,
+      "Prefab": {
+        "path": "variantes9x39/weapon_ak9_izhmash_9x39_container.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Kalashnikov AK-9 9x39 assault rifle",
+        "shortName": "AK-9",
+        "description": "Compact assault rifle of the AK hundred series chambered for the subsonic 9x39 cartridge, developed by Izhmash for special units as a rival to the AS VAL and the SR-3M. Fed from 20-round polymer magazines."
+      },
+      "es": {
+        "name": "Fusil de asalto Kalashnikov AK-9 9x39",
+        "shortName": "AK-9",
+        "description": "Fusil de asalto compacto de la serie cien de Kaláshnikov para el cartucho subsónico 9x39, desarrollado por Izhmash para unidades especiales como rival del AS VAL y del SR-3M. Usa cargadores de polímero de 20."
+      },
+      "es-mx": {
+        "name": "Fusil de asalto Kalashnikov AK-9 9x39",
+        "shortName": "AK-9",
+        "description": "AK de la serie cien para el cartucho subsónico 9x39."
+      },
+      "ru": {
+        "name": "Автомат Калашникова АК-9 9x39",
+        "shortName": "АК-9",
+        "description": "Малогабаритный автомат сотой серии под дозвуковой патрон 9x39, разработанный на «Ижмаше» для спецподразделений как конкурент АС «Вал» и СР-3М. Питание из полимерных магазинов на 20 патронов."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 78000,
+    "handbookPriceRoubles": 62400,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 12
+      }
+    ],
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "AK74",
+        "Level2": 2000,
+        "Level3": 2200,
+        "Templates": [
+          "6cd0a3b408379919001a7358"
+        ]
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6c2f39b2783769133fe95578",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "AK-9",
+        "_parent": "6c75ef48d0bea0bb8056eaae",
+        "_encyclopedia": "6cd0a3b408379919001a7358",
+        "_items": [
+          {
+            "_id": "6c75ef48d0bea0bb8056eaae",
+            "_tpl": "6cd0a3b408379919001a7358",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6cf20ae9004a85474ad88b0f",
+            "_tpl": "6ca682f10e1cd7541eea6087",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "6cf94b3f83560ce797e56601",
+            "_tpl": "6ceba62bbe7102936abdfb13",
+            "parentId": "6cf20ae9004a85474ad88b0f",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "6c2f337213e16e66f4026855",
+            "_tpl": "6c491c38908c41ce1243944e",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6c2a245d8df1621f204e336d",
+            "_tpl": "5649ade84bdc2d1b2b8b4587",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6c3a6732583e26e2d771d817",
+            "_tpl": "5ac50da15acfc4001718d287",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6c1f3cce3938345ac3c33930",
+            "_tpl": "5ac733a45acfc400192630e2",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_sight_rear"
+          },
+          {
+            "_id": "6cd5ddeef5e21088ab0f8ed7",
+            "_tpl": "5ac50c185acfc400163398d4",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6cf8b63bac28745abe539c1f",
+            "_tpl": "6c6c5064a224385abf4a1f20",
+            "parentId": "6c75ef48d0bea0bb8056eaae",
+            "slotId": "mod_magazine"
+          }
+        ]
+      }
+    ]
+  },
+  "6c491c38908c41ce1243944e": {
+    "itemTplToClone": "65144ff50e00edc79406836f",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/silencer_ak9_izhmash_9x39.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.7,
+      "Ergonomics": -15,
+      "Loudness": -30,
+      "Accuracy": 0,
+      "ExtraSizeLeft": 1
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9 9x39 quick-detach sound suppressor",
+        "shortName": "AK-9 sup.",
+        "description": "Quick-detach sound suppressor of the AK-9 assault rifle: all-steel, of traditional design and rated for automatic fire."
+      },
+      "es": {
+        "name": "Silenciador de desmontaje rápido del AK-9 9x39",
+        "shortName": "Sil. AK-9",
+        "description": "Silenciador de desmontaje rápido del fusil AK-9: todo de acero, de diseño tradicional y apto para fuego automático."
+      },
+      "es-mx": {
+        "name": "Silenciador de desmontaje rápido del AK-9 9x39",
+        "shortName": "Sil. AK-9",
+        "description": "Silenciador de desmontaje rápido del fusil AK-9."
+      },
+      "ru": {
+        "name": "Быстросъёмный глушитель АК-9 9x39",
+        "shortName": "ПБС АК-9",
+        "description": "Быстросъёмный прибор бесшумной стрельбы автомата АК-9: цельностальной, традиционной конструкции, рассчитан на автоматический огонь."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 32199,
+    "handbookPriceRoubles": 25200,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 9
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c3fea93b468765385409a82": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 28000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6c528325173868020df5f224": {
+    "itemTplToClone": "65144ff50e00edc79406836f",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/silencer_ots12_malysh_9x39.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.55,
+      "Ergonomics": -15,
+      "Loudness": -30,
+      "Accuracy": 0
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9-01 9x39 sound suppressor",
+        "shortName": "AK-9-01 sup.",
+        "description": "Detachable sound suppressor of the 2004 Izhmash AK-9-01 prototype: a steel can with a wrapped middle section and a knurled collar. Fits the AK-9-01 barrel extension."
+      },
+      "es": {
+        "name": "Silenciador del AK-9-01 9x39",
+        "shortName": "Sil. AK-9-01",
+        "description": "Silenciador desmontable del prototipo Izhmash AK-9-01 (2004): tubo de acero con el tramo central forrado y collar moleteado. Va en la prolongación de cañón del AK-9-01."
+      },
+      "es-mx": {
+        "name": "Silenciador del AK-9-01 9x39",
+        "shortName": "Sil. AK-9-01",
+        "description": "Silenciador desmontable del prototipo AK-9-01 (2004)."
+      },
+      "ru": {
+        "name": "Глушитель АК-9-01 9x39",
+        "shortName": "ПБС АК-9-01",
+        "description": "Съёмный глушитель опытного автомата АК-9-01 (2004): стальной корпус с обмоткой посередине и накатанной муфтой. Устанавливается на удлинитель ствола АК-9-01."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 29899,
+    "handbookPriceRoubles": 23400,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 9
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c262880d41d00599628f4cf": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 26000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6ca682f10e1cd7541eea6087": {
+    "itemTplToClone": "59c6633186f7740cf0493bb9",
+    "parentId": "56ea9461d2720b67698b456f",
+    "handbookParentId": "5b5f760586f774093e6cb509",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/gas_block_ak9_izhmash_9x39.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "6c937675498bdbd65d879564",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "6ca682f10e1cd7541eea6087",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ceba62bbe7102936abdfb13"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9 gas tube",
+        "shortName": "AK-9 tube",
+        "description": "Short gas tube of the AK-9 assault rifle. Fits only the AK-9 and takes only its railed handguard."
+      },
+      "es": {
+        "name": "Tubo de gases del AK-9",
+        "shortName": "Tubo AK-9",
+        "description": "Tubo de gases corto del fusil AK-9. Solo sirve en el AK-9 y solo admite su guardamanos con riel."
+      },
+      "es-mx": {
+        "name": "Tubo de gases del AK-9",
+        "shortName": "Tubo AK-9",
+        "description": "Tubo de gases corto del fusil AK-9."
+      },
+      "ru": {
+        "name": "Газовая трубка АК-9",
+        "shortName": "Трубка АК-9",
+        "description": "Укороченная газовая трубка автомата АК-9. Подходит только к АК-9, принимает только его цевьё с планкой."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 4024,
+    "handbookPriceRoubles": 3150,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 5
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c25d0f8bc3e7b3d822cd9ec": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 3500,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6ceba62bbe7102936abdfb13": {
+    "itemTplToClone": "5cbda392ae92155f3c17c39f",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/handguard_ak9_izhmash_9x39.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "6cc86d036e06d675290fbe22",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_foregrip",
+          "_parent": "6ceba62bbe7102936abdfb13",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c7fc87d2e221644f31c0298",
+                  "5cda9bcfd7f00c0c0b53e900",
+                  "59f8a37386f7747af3328f06",
+                  "619386379fb0c665d5490dbe",
+                  "5c87ca002e221600114cb150",
+                  "59fc48e086f77463b1118392",
+                  "5fce0cf655375d18a253eff0",
+                  "5cf4fb76d7f00c065703d3ac",
+                  "5b057b4f5acfc4771e1bd3e9",
+                  "5c791e872e2216001219c40a",
+                  "558032614bdc2de7118b4585",
+                  "58c157be86f77403c74b2bb6",
+                  "58c157c886f774032749fb06",
+                  "5f6340d3ca442212f4047eb2",
+                  "591af28e86f77414a27a9e1d",
+                  "5c1cd46f2e22164bef5cfedb",
+                  "5c1bc4812e22164bef5cfde7",
+                  "5c1bc5612e221602b5429350",
+                  "5c1bc5af2e221602b412949b",
+                  "5c1bc5fb2e221602b1779b32",
+                  "5c1bc7432e221602b412949d",
+                  "5c1bc7752e221602b1779b34",
+                  "64806bdd26c80811d408d37a",
+                  "64807a29e5ffe165600abc97",
+                  "648067db042be0705c0b3009",
+                  "65169d5b30425317755f8e25",
+                  "655df24fdf80b12750626d0a",
+                  "655dccfdbdcc6b5df71382b6",
+                  "661e52e29c8b4dadef008577",
+                  "661e53149c8b4dadef008579",
+                  "661e52415be02310ed07a07a",
+                  "661e52b5b099f32c28003586"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6cdb11a0dd9faddd095c1bf5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_tactical_000",
+          "_parent": "6ceba62bbe7102936abdfb13",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a800961159bd4315e3a1657",
+                  "57fd23e32459772d0805bcf1",
+                  "544909bb4bdc2d6f028b4577",
+                  "5d10b49bd7ad1a1a560708b0",
+                  "5c06595c0db834001a66af6c",
+                  "5cc9c20cd7f00c001336c65d",
+                  "5d2369418abbc306c62e0c80",
+                  "5b07dd285acfc4001754240d",
+                  "56def37dd2720bec348b456a",
+                  "5a7b483fe899ef0016170d15",
+                  "61605d88ffa6e502ac5e7eeb",
+                  "5a5f1ce64f39f90b401987bc",
+                  "560d657b4bdc2da74d8b4572",
+                  "5b3a337e5acfc4704b4a19a0",
+                  "5c5952732e2216398b5abda2",
+                  "57d17e212459775a1179a0f5",
+                  "6267c6396b642f77f56f5c1c",
+                  "644a3df63b0b6f03e101e065",
+                  "646f6322f43d0c5d62063715"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9 polymer handguard with rail",
+        "shortName": "AK-9 HG",
+        "description": "Polymer handguard of the AK-9 with an integrated lower rail and a cutout for the front sight block."
+      },
+      "es": {
+        "name": "Guardamanos de polímero del AK-9 con riel",
+        "shortName": "Guard. AK-9",
+        "description": "Guardamanos de polímero del AK-9, con riel inferior integrado y un recorte para el bloque del punto de mira."
+      },
+      "es-mx": {
+        "name": "Guardamanos de polímero del AK-9 con riel",
+        "shortName": "Guard. AK-9",
+        "description": "Guardamanos de polímero del AK-9, con riel inferior integrado."
+      },
+      "ru": {
+        "name": "Полимерное цевьё АК-9 с планкой",
+        "shortName": "Цевьё АК-9",
+        "description": "Полимерное цевьё АК-9 со встроенной нижней планкой и вырезом под колодку мушки."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 8049,
+    "handbookPriceRoubles": 6300,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c35b47795f9c225559aecce": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 7000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6cc7550b295c3d009e7d4223": {
+    "itemTplToClone": "5a9e81fba2750c00164f6b11",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/mag_sr3m130_negro_9x39_30.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "6cdb3908cf3135f3a0358e6e",
+          "_max_count": 30,
+          "_name": "cartridges",
+          "_parent": "6cc7550b295c3d009e7d4223",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "9x39 SR3M.130 30-round magazine (Black)",
+        "shortName": "SR3M.130 Blk",
+        "description": "SR3M.130 30-round steel magazine with a black finish, for the OTs-12, AK-9-01, and AK-9."
+      },
+      "es": {
+        "name": "Cargador SR3M.130 de 30 cartuchos 9x39 (negro)",
+        "shortName": "SR3M.130 negro",
+        "description": "Cargador de acero SR3M.130 de 30 cartuchos con acabado negro, para la OTs-12, el AK-9-01 y el AK-9."
+      },
+      "es-mx": {
+        "name": "Cargador SR3M.130 de 30 cartuchos 9x39 (negro)",
+        "shortName": "SR3M.130 negro",
+        "description": "Cargador de acero SR3M.130 de 30 cartuchos con acabado negro."
+      },
+      "ru": {
+        "name": "Магазин СР3М.130 на 30 патронов 9x39 (чёрный)",
+        "shortName": "СР3М.130 чёрн.",
+        "description": "Стальной магазин СР3М.130 на 30 патронов с чёрным покрытием, для ОЦ-12, АК-9-01 и АК-9."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 32199,
+    "handbookPriceRoubles": 25200,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c4968772cc1b0227292fc42": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 28000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6c88482f1ce66338d26790c7": {
+    "itemTplToClone": "57838f9f2459774a150289a0",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/mag_ots12_tskib_9x39_20.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.25,
+      "Cartridges": [
+        {
+          "_id": "6c95a756a593998cf422e45a",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "6c88482f1ce66338d26790c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "OTs-12 9x39 20-round magazine",
+        "shortName": "OTs-12 20",
+        "description": "Standard ribbed steel 20-round magazine of the OTs-12 \"Tiss\", shared with the OTs-14 \"Groza\"."
+      },
+      "es": {
+        "name": "Cargador de 20 cartuchos 9x39 para OTs-12",
+        "shortName": "OTs-12 20",
+        "description": "Cargador de serie de la OTs-12 «Tiss», de acero con costillas y 20 cartuchos; el mismo de la OTs-14 «Grozá»."
+      },
+      "es-mx": {
+        "name": "Cargador de 20 cartuchos 9x39 para OTs-12",
+        "shortName": "OTs-12 20",
+        "description": "Cargador de serie de la OTs-12 «Tiss», de acero y 20 cartuchos."
+      },
+      "ru": {
+        "name": "Магазин на 20 патронов 9x39 для ОЦ-12",
+        "shortName": "ОЦ-12 20",
+        "description": "Штатный стальной магазин ОЦ-12 «Тисс» на 20 патронов, общий с ОЦ-14 «Гроза»."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 7129,
+    "handbookPriceRoubles": 5580,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 18
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 10
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6cc30cc22a757b485f51ea05": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 6200,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6ce69a15396a39603a9ecf1d": {
+    "itemTplToClone": "57dc324a24597759501edc20",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/muzzle_ots12_tskib_9x39.bundle",
+        "rcid": ""
+      },
+      "Recoil": -8,
+      "Ergonomics": -3,
+      "Weight": 0.14
+    },
+    "locales": {
+      "en": {
+        "name": "OTs-12 9x39 muzzle brake",
+        "shortName": "OTs-12 MB",
+        "description": "Factory muzzle brake of the OTs-12 \"Tiss\" compact assault rifle."
+      },
+      "es": {
+        "name": "Freno de boca de la OTs-12 9x39",
+        "shortName": "Freno OTs-12",
+        "description": "Freno de boca de serie del fusil compacto OTs-12 «Tiss»."
+      },
+      "es-mx": {
+        "name": "Freno de boca de la OTs-12 9x39",
+        "shortName": "Freno OTs-12",
+        "description": "Freno de boca de serie del fusil compacto OTs-12 «Tiss»."
+      },
+      "ru": {
+        "name": "Дульный тормоз ОЦ-12 9x39",
+        "shortName": "ДТ ОЦ-12",
+        "description": "Штатный дульный тормоз малогабаритного автомата ОЦ-12 «Тисс»."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 3679,
+    "handbookPriceRoubles": 2880,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c00104414007675997ab3a5": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 3200,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6c769b955c4a9f6f6eb8e91a": {
+    "itemTplToClone": "57dc334d245977597164366f",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/reciever_ots12_tskib_std.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "6c7f7b101247218c8f59372b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "6c769b955c4a9f6f6eb8e91a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ffb0062459777a045af529"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.15
+    },
+    "locales": {
+      "en": {
+        "name": "OTs-12 dust cover with rear sight",
+        "shortName": "OTs-12 cover",
+        "description": "Dust cover of the OTs-12 \"Tiss\" with its protected rear sight mounted at the back of the receiver."
+      },
+      "es": {
+        "name": "Tapa del cajón de la OTs-12 con alza",
+        "shortName": "Tapa OTs-12",
+        "description": "Tapa del cajón de la OTs-12 «Tiss», con su alza protegida por orejetas al fondo del cajón."
+      },
+      "es-mx": {
+        "name": "Tapa del cajón de la OTs-12 con alza",
+        "shortName": "Tapa OTs-12",
+        "description": "Tapa del cajón de la OTs-12 «Tiss», con su alza protegida."
+      },
+      "ru": {
+        "name": "Крышка ствольной коробки ОЦ-12 с целиком",
+        "shortName": "Крышка ОЦ-12",
+        "description": "Крышка ствольной коробки ОЦ-12 «Тисс» с целиком в защитных щёчках."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 4600,
+    "handbookPriceRoubles": 3600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6cb860394596a304a86448ce": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 4000,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6c6c5064a224385abf4a1f20": {
+    "itemTplToClone": "57838f9f2459774a150289a0",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "variantes9x39/mag_ak9_izhmash_9x39_20.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "6cd1d9d93e83d55a75ae0fb6",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "6c6c5064a224385abf4a1f20",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0d688c86f77413ae3407b2",
+                  "61962d879bb3d20b0946d385",
+                  "57a0dfb82459774d3078b56c",
+                  "57a0e5022459774d1673f889",
+                  "5c0d668f86f7747ccb7f13b2",
+                  "6576f96220d53a5b8f3e395e"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "AK-9 9x39 20-round magazine",
+        "shortName": "AK-9 20",
+        "description": "Standard 20-round black polymer magazine for the AK-9 assault rifle."
+      },
+      "es": {
+        "name": "Cargador de 20 cartuchos 9x39 para AK-9",
+        "shortName": "AK-9 20",
+        "description": "Cargador de serie del AK-9, de polímero negro y 20 cartuchos."
+      },
+      "es-mx": {
+        "name": "Cargador de 20 cartuchos 9x39 para AK-9",
+        "shortName": "AK-9 20",
+        "description": "Cargador de serie del AK-9, de polímero negro y 20 cartuchos."
+      },
+      "ru": {
+        "name": "Магазин на 20 патронов 9x39 для АК-9",
+        "shortName": "АК-9 20",
+        "description": "Штатный магазин АК-9 из чёрного полимера на 20 патронов."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 8600,
+    "handbookPriceRoubles": 6750,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 16
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 10
+      }
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "6c9cf184cf74c1097b70ed27": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99999
+          },
+          "barters": [
+            {
+              "count": 7500,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
