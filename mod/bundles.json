@@ -16,6 +16,13 @@
       ]
     },
     {
+      "key": "variantes9x39/ak12_9x39_textures.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
       "key": "variantes9x39/mag_ots12_tskib_9x39_20.bundle",
       "dependencyKeys": [
         "assets/commonassets/physics/physicsmaterials.bundle",
@@ -107,6 +114,58 @@
     },
     {
       "key": "variantes9x39/handguard_ak9_izhmash_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/weapon_ak12_9x39_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/muzzle_ak12_9x39_flashhider.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/ak12_9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/mag_ak12_9x39_30.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "variantes9x39/ak12_9x39_textures.bundle"
+      ]
+    },
+    {
+      "key": "variantes9x39/handguard_ak12_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/gas_block_ak12_9x39.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "variantes9x39/silencer_ak12_9x39.bundle",
       "dependencyKeys": [
         "assets/commonassets/physics/physicsmaterials.bundle",
         "cubemaps",
